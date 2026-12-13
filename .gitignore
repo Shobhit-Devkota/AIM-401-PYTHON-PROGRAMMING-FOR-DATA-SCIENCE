@@ -1,12 +1,19 @@
-@"
+
+# Ignore large datasets
+NLP/dataset/*.json
+NLP/dataset/*.csv
+
+# Python cache
 __pycache__/
 *.py[cod]
-.venv/
-venv/
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment files
 .env
-.env.*
-!.env.example
-"@ | Set-Content .gitignore
-# Large PostgreSQL installer
-postgresql-18.6-4-windows-x64.exe
